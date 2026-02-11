@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental Mobile</title>
+    
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <!-- Favicon (Logo di Tab Browser) -->
+    <link rel="icon" type="image/png" href="favicon.png" sizes="32x32">
+
+    <!-- Link ke CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navbar -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo"><img src="logo.png" alt="Rental Mobile Logo"></a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#cars">Mobil</a>
+                <a href="tentang.html">Tentang Kami</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Temukan Mobil Terbaik Untuk Perjalanan Anda</h1>
+                <p>Sewa mobil premium dengan mudah dan cepat, di mana saja, kapan saja.</p>
+                <div class="search-bar">
+                    <div class="search-input">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <input type="text" placeholder="Lokasi Anda">
+                    </div>
+                    <div class="search-input">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <input type="date" placeholder="Tanggal Jemput">
+                    </div>
+                    <button class="search-button" type="button">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Car Gallery Section -->
+        <section id="cars" class="car-gallery">
+            <div class="container">
+                <h2>Pilihan Mobil Kami</h2>
+                
+                <!-- Filter Buttons -->
+
+                <!-- Car Cards Grid -->
+                <div class="car-grid">
+                    <!-- Mobil 1 (MPV) -->
+                    <div class="car-card" data-category="mpv">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1631361412355-3375a7d7b637?q=80&w=2070&auto=format&fit=crop" alt="Toyota Avanza">
+                            <span class="price-badge">Rp 400k/hari</span>
+                        </div>
+                        <h3>Toyota Avanza</h3>
+                        <div class="car-specs">
+                            <span><i class="fa-solid fa-gears"></i> Manual</span>
+                            <span><i class="fa-solid fa-gas-pump"></i> Bensin</span>
+                            <span><i class="fa-solid fa-chair"></i> 7 Kursi</span>
+                        </div>
+                        <a href="#" class="rent-button">Sewa Sekarang</a>
+                    </div>
+
+                    <!-- Mobil 2 (Sedan/City Car) -->
+                    <div class="car-card" data-category="sedan">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=2070&auto=format&fit=crop" alt="Honda Brio">
+                            <span class="price-badge">Rp 300k/hari</span>
+                        </div>
+                        <h3>Honda Brio</h3>
+                        <div class="car-specs">
+                            <span><i class="fa-solid fa-gears"></i> Auto</span>
+                            <span><i class="fa-solid fa-gas-pump"></i> Bensin</span>
+                            <span><i class="fa-solid fa-chair"></i> 5 Kursi</span>
+                        </div>
+                        <a href="#" class="rent-button">Sewa Sekarang</a>
+                    </div>
+                    
+                    <!-- Mobil 3 (SUV) -->
+                    <div class="car-card" data-category="suv">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1617083273839-2163894f786d?q=80&w=2070&auto=format&fit=crop" alt="Mitsubishi Pajero">
+                            <span class="price-badge">Rp 650k/hari</span>
+                        </div>
+                        <h3>Mitsubishi Pajero</h3>
+                        <div class="car-specs">
+                            <span><i class="fa-solid fa-gears"></i> Auto</span>
+                            <span><i class="fa-solid fa-gas-pump"></i> Diesel</span>
+                            <span><i class="fa-solid fa-chair"></i> 7 Kursi</span>
+                        </div>
+                        <a href="#" class="rent-button">Sewa Sekarang</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Rental. Semua Pasti Bisa!</p>
+        </div>
+    </footer>
+
+    <!-- Pop-up Modal -->
+    <div id="contact-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-button">&times;</button>
+            <h2>Hubungi Kami</h2>
+            <p>Untuk melanjutkan pemesanan atau informasi lebih lanjut, silakan hubungi kami melalui kontak di bawah ini.</p>
+            <p><strong>Telepon:</strong> 0812-3456-7890</p>
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/6281234567890" target="_blank">0812-3456-7890</a></p>
+        </div>
+    </div>
+
+    <!-- Link ke JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
